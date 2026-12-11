@@ -1,4 +1,6 @@
-let g =137;
+let bg =137;
+let bg2 =170;
+let bg3 = 190;
 let colors = ['#9bcf86','#48e2f7','#8f2207','#ed9316','#fce871'];
 let sharwama = 1;
 let hacce = ['💿','☠','🌱']
@@ -25,7 +27,7 @@ function setup(){
 
 }
 function draw(){
-  background(g)
+  background(bg,bg2,bg3)
   body()
   arms()
   face()
@@ -73,7 +75,9 @@ function hacc(){
 
 }
 function repaint (){
- g = random(255);
+ bg = random(255);
+ bg2 = random(255);
+ bg3 = random(255);
   }
 function paintover(){
   if(sharwama > 3 ){
