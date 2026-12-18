@@ -2,7 +2,7 @@ let bg =137;
 let bg2 =170;
 let bg3 = 190;
 let colors = ['#9bcf86','#48e2f7','#8f2207','#ed9316','#fce871'];
-let sharwama = 1;
+let bodyColour = 1;
 let hacce = ['💿','☠','🌱']
 let agosto= 1;
 let jazz;
@@ -19,6 +19,9 @@ function setup(){
    let button3 =createButton('change hair accsesories')
    button3.position(300, 100)
    button3.mousePressed(CHANGEHACC)
+   let button4 = createButton('add body colour')
+   button4.position(480,100)
+   button4.mousePressed(addColour)
 
    //the div that holds the HACC emoji
  // jazz = createDiv(hacce[2])
@@ -37,7 +40,7 @@ function draw(){
 
 function body(){
  noStroke()
- fill ( colors[sharwama])
+ fill ( colors[bodyColour])
   //body
   ellipse(400,400,300,340)
 }
@@ -80,13 +83,16 @@ function repaint (){
  bg3 = random(255);
   }
 function paintover(){
-  if(sharwama > 3 ){
-    sharwama = 0 ;
-  } else {sharwama++}
+  if(bodyColour > 3 ){
+    bodyColour = 0 ;
+  } else {bodyColour++}
 }
 function CHANGEHACC(){
  if(agosto > 3 ){
    agosto= 0 ;
   } else {agosto++}
+}
 
+function addColour(){
+  prompt('What colour would you like to add')
 }
